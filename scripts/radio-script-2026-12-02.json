@@ -1,0 +1,120 @@
+{
+ "utterances": [
+  {
+   "speaker": "akari",
+   "text": "こんにちは、水野あかりです。AIビジネスニュース、12月3日配信分をお届けします。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "こんにちは、高瀬直人です。対象は12月2日に公開されたニュース、日本5件と海外7件です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "この番組の音声はAIで生成しています。発音や話し方が不自然な場合がありますが、ご了承ください。"
+  },
+  {
+   "speaker": "akari",
+   "text": "まずメルカリ。新しいAIサービスを試せる場「mercari0」が始動し、QとTが提供開始です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "完成を待たずベータで出して学ぶ場だそうです。Qは会話で買い物を支援、Tはカードの現在価値を示します。"
+  },
+  {
+   "speaker": "akari",
+   "text": "パナソニック コネクトは、広告動画の法令抵触リスクをAIが抽出する審査サポートを開始しました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "AIはリスク箇所の提示まで、最終判断は人。15分という処理時間は同社の検証値です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "ゴムマリのAI PoCは、AI機能を載せる前に精度を実測して、進むか止まるかを判断するサービスです。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "進めない判断も成果物に含むのが率直ですね。価格は100万円から、期間は2週間から5週間です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "国際航業は自治体向けGISの操作を助けるAIアシストを開発中です。まだ提供開始ではありません。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "回答に参照元リンクを付ける設計です。検証中の段階である点を区別してお伝えします。"
+  },
+  {
+   "speaker": "akari",
+   "text": "AI Portalizeは、社内のAI利用状況が見えるダッシュボードを無料で提供開始しました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "会話の中身は扱わず、利用回数だけを見る設計だそうです。定着段階の可視化ですね。"
+  },
+  {
+   "speaker": "akari",
+   "text": "海外はAWSのre:Inventが中心です。Amazon初のオープンウェイト基幹モデルErgoが一般提供です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "重みも公開され自社環境で動かせます。性能の数値はAmazon自身の評価なので検証はこれからです。"
+  },
+  {
+   "speaker": "akari",
+   "text": "AWS Greenlightは、エージェントのルールを数学的に証明して強制する仕組み。プレビューです。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "ただし対応リージョンに東京は含まれません。料金と一般提供の時期も未発表です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "OpenAIのサイバー防御DaybreakがBedrockで提供開始。承認を得た顧客限定です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "最大2,500万ドルのクレジットも発表値です。誰でも無料、ではない点に注意ですね。"
+  },
+  {
+   "speaker": "akari",
+   "text": "Claude Managed AgentsもBedrockにプレビュー提供。AWSが運用する形になりました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "昨日のデータセンター内Claudeとは別物です。データはAWS内に留まる設計だそうです。"
+  },
+  {
+   "speaker": "akari",
+   "text": "MicrosoftはCopilotをMicrosoft 365なしで単体販売開始。Google派の企業も対象です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "スイートを二重に買わずに済む、購買条件の変更ですね。単体価格は公式ブログに明示がありません。"
+  },
+  {
+   "speaker": "akari",
+   "text": "NVIDIAはオープンモデルNemotron 4を発表。ただし第1弾の提供は2027年初頭です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "発表と提供開始は別、という好例ですね。小型のDecisionは12月中旬の予定です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "最後はOpenAIの常時稼働エージェントDotsが、ChatGPT Plusへ広がりました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "月20ドル帯で先回りエージェントが試せます。Plus向けは段階的な展開だそうです。"
+  },
+  {
+   "speaker": "akari",
+   "text": "今日はここまで。数値は自己申告や見込みを含むものもあり、各記事の注記もぜひご覧ください。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "水野あかりと高瀬直人でした。次回もお楽しみに。"
+  }
+ ]
+}
