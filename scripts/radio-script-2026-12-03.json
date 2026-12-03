@@ -1,0 +1,136 @@
+{
+ "utterances": [
+  {
+   "speaker": "akari",
+   "text": "こんにちは、水野あかりです。AIビジネスニュース、12月4日配信分をお届けします。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "こんにちは、高瀬直人です。対象は12月3日に公開されたニュース、日本7件と海外7件です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "この番組の音声はAIで生成しています。発音や話し方が不自然な場合がありますが、ご了承ください。"
+  },
+  {
+   "speaker": "akari",
+   "text": "まずパナソニックHD。フィジカルAI向けの2技術の論文がNeurIPS 2026に採択されました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "一人称映像から全身の動きを3次元で推定する技術など。数値は同社の自社評価です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "電通グループは、マーケティング特化のAIエージェントを15種に拡充しました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "調査から資料制作まで工程単位で支援する形です。クライアント向けに順次提供です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "安川電機は、両手を使う作業に対応する双腕AIロボットの販売を開始しました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "片腕10キロ可搬の量産製品です。販売開始は12月1日、報道が12月3日でした。"
+  },
+  {
+   "speaker": "akari",
+   "text": "データXのkpieeは、経営管理業務をAIが遂行するエージェントモードのβ版を開発。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "権限は利用者の範囲内、判断が必要な操作は承認制。まだβ版の段階です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "Yuimediは臨床研究を支えるAI、YuiResearchの日本語版の提供を開始しました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "解析データそのものはPCの外に出さない設計が特徴です。30日間の無料トライアルも。"
+  },
+  {
+   "speaker": "akari",
+   "text": "LINEカレンダーには、写真から予定を見つけるCalendar AIが加わります。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "ただし提供は12月中旬から順次。AIが自動登録はせず、本人が確認して登録します。"
+  },
+  {
+   "speaker": "akari",
+   "text": "マイクロメイツは、採用業務を支援するAIエージェントサービスを提供開始。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "面接準備から評価の下書きまで。採否の判断は人が行う分担です。価格は195万円から。"
+  },
+  {
+   "speaker": "akari",
+   "text": "海外です。Googleはリアルタイム音声モデルGemini 4 Liveを発表しました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "初回応答は0.39秒、翻訳版は2秒未満で開始。数値はGoogleの自己申告です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "OpenAIの常時稼働エージェントDotsは、ChatGPT Plus全世界と欧州へ拡大。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "任せておくAIが標準プランに。ただし決済代行のWalletは米国限定です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "OpenAIはSpaceXとの新合意で、Grok Buildへのモデル提供打ち切りを撤回しました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "旧Cursorですね。人気ツールでモデルを選べる状態が維持されます。"
+  },
+  {
+   "speaker": "akari",
+   "text": "SalesforceとOpenAIはChatGPTforceを発表。ChatGPT内でCRMを操作できます。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "プラグイン等は提供開始済み、Slackbotの音声は2027年初頭の予定です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "Perplexityは、自律型AIエージェントによる2週間の攻撃を全て阻止したと公表。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "攻撃側もエージェントの時代です。数値は同社の調査に基づく自己申告です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "元Google主任科学者Jeff Deanらの新会社が、シードで12億ドル調達を発表。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "製品未公開での大型調達です。生産性10倍という主張は同社の自己評価です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "Ai2はオープンな視覚WebエージェントMolmoWeb 2を公開しました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "重み・データ・コードまで一式公開。自社環境で検証できるのが強みです。"
+  },
+  {
+   "speaker": "akari",
+   "text": "今日はここまで。数値は自己申告や見込みを含むものもあり、各記事の注記もぜひご覧ください。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "水野あかりと高瀬直人でした。次回もお楽しみに。"
+  }
+ ]
+}
