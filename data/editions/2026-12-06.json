@@ -1,0 +1,93 @@
+{
+ "articles": [
+  {
+   "category": "business_case",
+   "eventDate": "集計対象は2026年11月10日時点の受注実績で、発表日（12月6日）とは異なる。レポートは2026年11月版。",
+   "eventDateNote": "集計日と発表日を区別している。",
+   "id": "shake-aishaker-sme-report-20261206",
+   "metricsNote": "22社・6社・11社はいずれも同社の受注記録に基づく自己申告値（AIShaker調べ）。同社自身が「受注ベースの社数であり、すべての会社で実装が完了しているわけではありません」「削減時間・定着率は本レポートに含めていません」と注記しており、第三者検証済みの導入効果ではない。",
+   "originalUrl": "https://prtimes.jp/main/html/rd/p/000000093.000187561.html",
+   "publicationDate": "2026-12-06",
+   "publicationDateEvidenceUrl": "https://prtimes.jp/main/html/rd/p/000000093.000187561.html",
+   "publicationDateJst": "2026-12-06",
+   "publicationDateNote": "PR TIMES原典ページを直接開き、公開メタ情報「Published: 2026-12-06 19:31:12」を確認した。",
+   "publicationTimezoneEvidenceUrl": "https://prtimes.jp/main/html/rd/p/000000093.000187561.html",
+   "publishedAtOriginal": "2026年12月6日 19時31分（日本時間）",
+   "publisher": "PR TIMES（株式会社Shake発表）",
+   "region": "japan",
+   "selfReportedMetrics": true,
+   "sourceType": "press release (PR TIMES)",
+   "summary": "中小企業向けAI導入支援「AIShaker」を運営する株式会社Shakeは、2026年11月10日時点の自社受注実績を集計したレポートを公開した。対象は受注が確定した中小企業22社で、9月以降は従来の飲食・小売・教育に加え、製造業（紙の伝票の転記や4部門の手作業）と士業（弁護士法人の毎週の確認作業）へ導入業種が広がった。1日密着支援の後に継続開発へ進んだ6社では、手元の作業軽減の次に「部門や案件をまたいだ数字を見たい」という課題が共通して現れたという。また22社中11社は採用支援サービスも併用していた。",
+   "title": "中小企業のAI導入レポート（2026年11月版） — 受注22社の集計で、導入業種は製造業・士業へ拡大",
+   "vendors": [
+    "株式会社Shake",
+    "AIShaker"
+   ],
+   "whyItMatters": "アンケートではなく受注・契約記録ベースで導入の広がりを見た集計で、中小企業のAI導入が単発の作業軽減から部門横断の数字の可視化へ進む段階を示している。製造業や士業のような紙・確認作業の多い業種へ広がった点は、支援事業者・導入検討企業双方の具体的な材料になる。"
+  },
+  {
+   "category": "trend",
+   "eventDate": "製品・サービスの提供開始ではなく、2026年12月6日朝刊に掲載されたインタビュー企画。",
+   "eventDateNote": "新規発表ではなく同日掲載の動向記事である。",
+   "id": "nikkei-physical-ai-sovereign-model-20261206",
+   "metricsNote": "リードの確認範囲に売上・効果等の具体的数値は含まれない。「戦略17分野」は政府の位置づけとして記事が紹介する表現。",
+   "originalUrl": "https://www.nikkei.com/article/DGXZQOCD057330V01C26A0000000/",
+   "publicationDate": "2026-12-06",
+   "publicationDateEvidenceUrl": "https://www.nikkei.com/article/DGXZQOCD057330V01C26A0000000/",
+   "publicationDateJst": "2026-12-06",
+   "publicationDateNote": "日本経済新聞の記事ページを直接開き、冒頭の「2026年12月6日 5:00［会員限定記事］」「紙面掲載記事」の表示を確認した。本文は有料会員限定で、要約はリードと見出しの確認範囲に基づく。",
+   "publicationTimezoneEvidenceUrl": "https://www.nikkei.com/article/DGXZQOCD057330V01C26A0000000/",
+   "publishedAtOriginal": "2026年12月6日 5時00分（日本時間）",
+   "publisher": "日本経済新聞",
+   "region": "japan",
+   "selfReportedMetrics": false,
+   "sourceType": "news interview (Nikkei)",
+   "summary": "日本経済新聞は2026年12月6日朝刊向けのインタビュー企画を掲載した。AIがロボットを自律的に制御する「フィジカルAI」について、日本のAI開発は米中に後れを取ってきた一方、政府はフィジカルAIを戦略17分野に位置づけて巻き返しを図り、企業連合による基盤モデル開発も進み始めたとして、産学の関係者に日本の勝ち筋を聞いている。安川電機会長兼社長の小笠原浩氏らが登場し、「中国の一歩先」を目指す姿勢が示された。記事本文は会員限定のため、確認できたのはリードと見出しの範囲である。",
+   "title": "フィジカルAI、勝ち筋は — 「中国の一歩先へ」「主権持つモデルを」（日経インタビュー）",
+   "vendors": [
+    "安川電機",
+    "日本経済新聞"
+   ],
+   "whyItMatters": "新製品の発表ではなく、日本の製造業・ロボット産業がフィジカルAIで「主権を持つ基盤モデル」の開発へ向かうかどうかという政策・産業動向を、主要企業の経営者の言葉で把握できる記事。製造業の自動化戦略を考えるうえでの背景材料になる。"
+  },
+  {
+   "category": "product",
+   "corroborationLabel": "裏付け報道（9to5Google）",
+   "corroborationUrl": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+   "eventDate": "クォータリセットは発表と同時に実施された一回性の措置。対象はAntigravity内のGemini枠のみで、全ユーザー向け。新上限や定期リフレッシュの変更は発表されていない。",
+   "eventDateNote": "恒常的な上限緩和ではない。",
+   "id": "google-antigravity-5m-quota-reset-20261206",
+   "metricsNote": "週次アクティブユーザー500万人はGoogle（Mohan氏）の自己申告で、定義・有料比率は未公表、第三者検証なし。日次アクティブ60%超増・Ultra契約2倍超もGoogle側説明として9to5Googleが伝えた自己申告数値。",
+   "originalUrl": "https://x.com/_mohansolo/status/2129336314948681895",
+   "publicationDate": "2026-12-05",
+   "publicationDateEvidenceUrl": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+   "publicationDateJst": "2026-12-06",
+   "publicationDateNote": "一次発表はVarun Mohan氏のX投稿。投稿時刻「2026-12-05 22:05 UTC」はDevelopers Codex等の複数媒体の引用で一致を確認し、日本時間では12月6日07時05分で対象日内。9to5Googleの記事（公開メタデータ 2026-12-06T01:32:16+00:00）も同じ内容を裏付けている。X原投稿は本制作環境から直接取得できなかったため、投稿文と時刻は複数媒体の一致した引用で確認した。",
+   "publicationTimezoneEvidenceUrl": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+   "publishedAtOriginal": "2026年12月5日 22時05分（UTC）／日本時間12月6日 07時05分",
+   "publisher": "Google DeepMind（Varun Mohan氏のX投稿）",
+   "region": "world",
+   "selfReportedMetrics": true,
+   "sourceType": "official X post (Google DeepMind) corroborated by 9to5Google",
+   "summary": "Google DeepMindでAntigravityを率いるVarun Mohan氏はXで、AIコーディング基盤Antigravityの週次アクティブユーザーが500万人に到達したと発表し、あわせて全ユーザーのGeminiクォータをリセットすると表明した。新しい上限値や恒常的な緩和策の発表ではなく、使い切った枠が回復する一回性のリセットである。9to5Googleは、Gemini 4ファミリー投入（10月）以降、Antigravityの日次アクティブユーザーが60%超増え、Google AI Ultraの有料契約も2倍超になったというGoogle側の説明も伝えている。",
+   "title": "GoogleのAIコーディング基盤「Antigravity」、週間利用者500万人到達 — 全員のGeminiクォータをリセット",
+   "vendors": [
+    "Google",
+    "Google DeepMind",
+    "Antigravity"
+   ],
+   "whyItMatters": "Antigravityを業務利用している開発者は、週次枠を使い切って止まっていた作業を再開できる。ただし上限そのものが上がったわけではないため、再開前にアプリのModels画面やCLIの利用量表示で残量を確認するのが確実。利用者数の伸びは、エージェント型コーディング基盤の需要が年末も衰えていないことを示す材料になる。"
+  }
+ ],
+ "editionDate": "2026-12-07",
+ "notice": "2026年12月6日（日本時間）に公開されたと一次情報で確認できたAIビジネス関連記事3件（日本2件・海外1件）の部分版です。12月6日は日曜日のため新規発表は非常に少なく、日本ではShakeの中小企業AI導入レポート（受注22社の集計）と、日経のフィジカルAI特集インタビューを確認しました。海外ではGoogleのAIコーディング基盤Antigravityの週間利用者500万人到達とGeminiクォータ全員リセットが対象日内に確認できた唯一の大きな動きでした。OpenAIとAnthropicの暗号に関する共同声明は、公式メタデータの公開日が日本時間12月5日に当たるため対象外としました。DラボMCPのAIチャンネル最新ブログは12月5日付までで、原発表日が12月6日と確認できる候補はなかったため出典には使っていません。Grok無料Webはブラウザで「Your request was blocked.」と表示され利用できませんでした。発表日と実際の提供・展開時期を区別し、自己申告値や推計・目標は注記しています。網羅リストではありません。",
+ "radioAudioUrl": "https://kamokamojp.github.io/ai-business-news/editions/radio_show-2026-12-06.mp3",
+ "radioBuilderPath": "scripts/build-radio-2026-12-06.mjs",
+ "radioScriptPath": "scripts/radio-script-2026-12-06.json",
+ "radioSpeechPath": "scripts/speech-2026-12-06.js",
+ "schemaVersion": 1,
+ "sourceDate": "2026-12-06",
+ "status": "partial",
+ "timezone": "Asia/Tokyo",
+ "updatedAt": "2026-12-06T18:15:00Z"
+}
