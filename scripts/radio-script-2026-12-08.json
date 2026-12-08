@@ -1,0 +1,124 @@
+{
+ "utterances": [
+  {
+   "speaker": "akari",
+   "text": "こんにちは、水野あかりです。AIビジネスニュース、12月9日配信分をお届けします。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "こんにちは、高瀬直人です。対象は12月8日に公開されたニュース、日本8件と海外4件です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "この番組の音声はAIで生成しています。発音や話し方が不自然な場合がありますが、ご了承ください。"
+  },
+  {
+   "speaker": "akari",
+   "text": "今日の主題は、AIエージェントの「お金と統制」です。まず日本から。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "三菱UFJ銀行など5社は、エージェント決済「Agentic Payment」の検討を始めました。"
+  },
+  {
+   "speaker": "akari",
+   "text": "本人確認や権限の範囲を、銀行と決済側が先に設計する動きです。実証は来年3月が目標です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "ワンバンクは、AIエージェント専用のプリペイドカード「AIカード」を提供開始。"
+  },
+  {
+   "speaker": "akari",
+   "text": "最大10万円までチャージして任せる形で、対応AIにはClaudeやGrok Botが含まれます。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "カラクリは、閉域環境や自社GPU上にAIを構築するプライベートAIサービスを開始。"
+  },
+  {
+   "speaker": "akari",
+   "text": "機密データを外に出せない業務向けに、構築から運用まで担うサービスです。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "Polaris.AIは、エージェントの統制基盤「AI Agent Security & Governance」を開始。"
+  },
+  {
+   "speaker": "akari",
+   "text": "ルール作りから安全制御、運用の見える化までをまとめた基盤です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "Spark Researchは、チャットで指示して分析できる「分析AIエージェント」を追加。"
+  },
+  {
+   "speaker": "akari",
+   "text": "集計やグラフ化、示唆まで返す機能で、標準機能として無料提供だそうです。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "三菱電機と神鋼環境ソリューションは、下水処理の省力化へAI支援システムを共同開発。"
+  },
+  {
+   "speaker": "akari",
+   "text": "汚泥の含水率を見て脱水設備の制御に生かす仕組みで、市場投入は2027年度以降が目標です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "政府は成長戦略の原案で、フィジカルAIロボットを2030年に35万台入れる目標を提示。"
+  },
+  {
+   "speaker": "akari",
+   "text": "あくまで政府の目標値で、投資総額はまだ公表されていません。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "JR九州のGemini活用事例も紹介されました。非エンジニアが業務アプリを内製しています。"
+  },
+  {
+   "speaker": "akari",
+   "text": "開発期間の数字は事例側の自己申告で、元のGoogleブログは10月公開のものです。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "海外に移ります。NvidiaやMicrosoft、OpenAI、Notionがエージェント相互運用を表明。"
+  },
+  {
+   "speaker": "akari",
+   "text": "文脈を持ち運べるようにする取り組みで、現時点では宣言段階、実装はこれからです。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "Metaの個人AIエージェント「Muse」は、EUで提供が始まりました。"
+  },
+  {
+   "speaker": "akari",
+   "text": "18歳以上向けで、アプリやWeb、WhatsAppから使えます。グラス展開は今後だそうです。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "IntuitとAnthropicは「QuickBooks in Claude」を米国で正式提供。"
+  },
+  {
+   "speaker": "akari",
+   "text": "経理の分類や照合をClaudeから行う形で、利用数などの数字はIntuitの自己申告です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "Inco AIはシードで4,500万ドルを調達。AIエージェントで推論自体を最適化します。"
+  },
+  {
+   "speaker": "akari",
+   "text": "処理量などの数字は同社の申告です。推論コストをAIで削る事業ですね。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "今日はここまで。エージェントに任せる範囲と、その見張り方を考える一日でした。"
+  },
+  {
+   "speaker": "akari",
+   "text": "水野あかりと高瀬直人でした。次回もお楽しみに。"
+  }
+ ]
+}
