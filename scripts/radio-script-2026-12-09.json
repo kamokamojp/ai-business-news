@@ -1,0 +1,140 @@
+{
+ "utterances": [
+  {
+   "speaker": "akari",
+   "text": "こんにちは、水野あかりです。AIビジネスニュース、12月10日配信分をお届けします。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "こんにちは、高瀬直人です。対象は12月9日に公開されたニュース、日本7件と海外7件です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "この番組の音声はAIで生成しています。発音や話し方が不自然な場合がありますが、ご了承ください。"
+  },
+  {
+   "speaker": "akari",
+   "text": "今日の主題は、エージェントの広がりと、AIを支える土台です。まず日本から。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "Googleは画像モデル「Nano Banana 3」を公開。レイヤー分解や透過背景に対応します。"
+  },
+  {
+   "speaker": "akari",
+   "text": "生成画像を部品として直せる時代です。提供範囲はプランで異なる点に注意です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "富士通は、複数ロボットを協調制御する「Kozuchi Physical OS」V1.0を開発。"
+  },
+  {
+   "speaker": "akari",
+   "text": "性能の数字は富士通の自社評価です。一般提供ではなく、実環境での検証段階です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "LINEヤフーは、記事や投稿から地図を自動生成する「Maproom」を開始しました。"
+  },
+  {
+   "speaker": "akari",
+   "text": "場所を入口にコンテンツを再編する試みで、開始時点で40万件以上の地図だそうです。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "テラスカイとCuonは、営業の次の一手を提案する「AI エージェント for SFA」を開始。"
+  },
+  {
+   "speaker": "akari",
+   "text": "自社の営業データを正本に整えてからエージェント化する進め方が要点です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "NTTデータの支援メニューには、営業AIエージェント「Stockwork」が加わりました。"
+  },
+  {
+   "speaker": "akari",
+   "text": "ツール単体ではなく、データ基盤と現場伴走で売る形が同日に重なりました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "ニュウジアは、運送向けAIエージェント「NiuLogi.ai」を開始。見積をルールで計算します。"
+  },
+  {
+   "speaker": "akari",
+   "text": "金額はAIに推測させない設計です。効果の計算例は同社の仮定計算と明記されています。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "イーライフは、AI検索対策「eLife AIM Solutions」を一般提供開始。"
+  },
+  {
+   "speaker": "akari",
+   "text": "ChatGPTやGeminiに自社ブランドがどう語られているかを、ペルソナ別に分析します。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "海外に移ります。Googleは業務向け「Gemini agent」を世界展開しました。"
+  },
+  {
+   "speaker": "akari",
+   "text": "専門エージェント「minis」はプレビュー段階。他社モデルも選べる開放路線です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "NVIDIAは、Perplexityのエージェント「Computer」を全社展開したと発表。"
+  },
+  {
+   "speaker": "akari",
+   "text": "機密作業は手元のPCで閉じる設計です。実績の数字は両社の自己申告です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "ニューヨーク・タイムズは、SpaceXのAI部門を提訴。Grokの学習データが争点です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "提訴は12月7日で、報道が出たのが日本時間の9日です。損害額は原告側の主張です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "Robloxは、文章でゲームが作れる「Build」を米国で展開開始しました。"
+  },
+  {
+   "speaker": "akari",
+   "text": "利用者や制作本数の数字はRobloxの自己申告。世界展開は2027年の予定です。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "Anthropicは、Claudeで暗号を破る研究の支援を禁止するポリシー改定を発表。"
+  },
+  {
+   "speaker": "akari",
+   "text": "能力が上がったから使い方を締める動きです。誤判定への備えも実務課題になります。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "Metaは小型モデル「Muse Ember 1.1」を公開。価格は3割下がり、15日まで無料です。"
+  },
+  {
+   "speaker": "akari",
+   "text": "安い小型モデルに定型処理を逃がす多段構成が、価格表つきで具体化しました。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "サムスン電子は、米国の冷却企業Modexusを約144億ドルで買収することで合意。"
+  },
+  {
+   "speaker": "akari",
+   "text": "同社史上最大の買収です。完了は2027年の予定で、規制審査などの条件付きです。"
+  },
+  {
+   "speaker": "naoto",
+   "text": "今日はここまで。エージェントが広がるほど、土台とルールが大事になる一日でした。"
+  },
+  {
+   "speaker": "akari",
+   "text": "水野あかりと高瀬直人でした。次回もお楽しみに。"
+  }
+ ]
+}
