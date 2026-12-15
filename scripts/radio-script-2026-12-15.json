@@ -1,0 +1,140 @@
+{
+  "utterances": [
+    {
+      "speaker": "akari",
+      "text": "こんにちは、水野あかりです。AIビジネスニュース、12月16日配信分をお届けします。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "こんにちは、高瀬直人です。対象は12月15日に公開されたニュース、日本11件と海外3件です。"
+    },
+    {
+      "speaker": "akari",
+      "text": "この番組の音声はAIで生成しています。発音や話し方が不自然な場合がありますが、ご了承ください。"
+    },
+    {
+      "speaker": "akari",
+      "text": "12月15日は火曜日。まず日本から、Sakana AIの発表です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "Sakana AIが、コーディングエージェント「Sakana Code」をオープンソースで公開しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "既定モデル「Fugu Max v2」も発表。ベンチマークは全て同社の自己申告です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "ソフトバンクはAI事業の新ブランド「AI INNOVENDOR」を発表しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "AIインフラを海外の通信事業者へ外販する姿勢を明確にした宣言です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "Anthropicは、Claudeのリセラープログラムを日本と韓国で開始しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "国内5社を通じ、円建て・日本語の契約で導入できます。英語版の発表は14日付です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "ドコモ・フィナンシャルグループは、dカードの不正利用調査にAIを導入しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "10月受付分の約75%でAI判定から後続対応へ進めたそうですが、こちらも同社の自己申告です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "プロフィールドは新聞向けAI2種の有償トライアルを、2027年1月から始めます。"
+    },
+    {
+      "speaker": "akari",
+      "text": "レイアウトと見出しの生成で、外部の商用LLMには接続しない設計です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "ハービットの「Harbitt Docs AI」は、国際物流の書類業務をメール起点で自動化します。"
+    },
+    {
+      "speaker": "akari",
+      "text": "書類の格納から不足の検知、依頼メールの下書きまで担うそうです。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "ストラテジックマーケティングは、現場常駐型の「FDE/FDM支援」を本格開始しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "ツールを入れて終わりでなく、現場で使われる仕組みを残す支援ですね。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "Stockの調査では、社内AIの利用率が大手52.5%、小規模20.2%と約2.6倍の差でした。"
+    },
+    {
+      "speaker": "akari",
+      "text": "調査主体はAIツール販売会社自身です。導入しても情報が埋もれる課題も大きいそうです。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "トムソン・ロイターは、貿易業務向けAI機能の日本提供を開始しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "根拠リンク付きの回答と、HSコードの分類候補を提示する専門業務向けです。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "KING OF TIMEに、生成AI型チャットボットが順次提供されます。"
+    },
+    {
+      "speaker": "akari",
+      "text": "ヘルプを根拠に自己解決を支援し、解けない場合は有人サポートへ引き継ぎます。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "アルダグラムは「KANNA AIエージェント」β版の実証を開始。正式版は2027年1月予定です。"
+    },
+    {
+      "speaker": "akari",
+      "text": "現場の日報や写真を横断して使う、建設・製造向けのエージェントですね。続いて海外です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "Googleが、新しいGemini agentとGemini Liveのエージェント機能を発表しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "先回りして用事を処理しますが、新agentの初回対象に日本は含まれていません。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "OpenAIは、ChatGPTのリアルタイムPC操作「Skydive」を提供開始しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "速度の数値はOpenAIの自己測定。一次ページに公開時刻の表示はない点も記事に明記しました。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "Anthropicは、Economic Indexのデータを今後、月次で公開すると発表しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "Claudeの利用はコーディングから文書・分析へ広がっているそうです。数値は同社の分類データです。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "GitHub CopilotのコードレビューGAは、日本時間では16日未明の発表のため明日の号で扱います。"
+    },
+    {
+      "speaker": "akari",
+      "text": "詳しくはページの記事一覧と出典リンクをご覧ください。それでは、また明日。"
+    }
+  ]
+}
