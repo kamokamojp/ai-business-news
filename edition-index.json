@@ -3,6 +3,12 @@
   "timezone": "Asia/Tokyo",
   "editions": [
     {
+      "editionDate": "2026-12-16",
+      "sourceDate": "2026-12-15",
+      "path": "editions/2026-12-15.html",
+      "status": "partial"
+    },
+    {
       "editionDate": "2026-12-15",
       "sourceDate": "2026-12-14",
       "path": "editions/2026-12-14.html",
