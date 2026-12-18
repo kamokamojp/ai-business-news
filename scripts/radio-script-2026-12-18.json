@@ -1,0 +1,136 @@
+{
+  "utterances": [
+    {
+      "speaker": "akari",
+      "text": "こんにちは、水野あかりです。AIビジネスニュース、12月19日配信分をお届けします。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "こんにちは、高瀬直人です。対象は12月18日に公開されたニュース、日本8件と海外8件です。"
+    },
+    {
+      "speaker": "akari",
+      "text": "この番組の音声はAIで生成しています。発音や話し方が不自然な場合がありますが、ご了承ください。"
+    },
+    {
+      "speaker": "akari",
+      "text": "12月18日は金曜日。まず日本から、経済産業省とNoetraの発表です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "国産LLMのNoetra-110Bと、MoE型のNoetra-226B-A20B、2種の提供が始まりました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "当面は国内の法人や団体の非商用利用が対象です。フィジカルAIの土台になるか注目ですね。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "次はJALです。投資家向けAIチャットボット「IR-AI」の実証運用を始めました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "決算数値など定型的な確認はAIに任せて、人は本質的な対話へ。IRでも役割分担が進みます。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "ファイルフォースは「Fileforce AI」を発表し、第一弾のFileforce MCPを提供開始しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "外部AIが本人の権限の範囲でファイルを扱い、操作は監査ログに残ります。安心設計ですね。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "LayerXのAi Workforceには、エージェントの仕事を確認するカスタムアプリが登場しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "エクサベース AI for 介護は、介護業務向けのエージェントを30種以上そろえて提供開始です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "テルミックは月約7万枚の図面をAIで読み取る見積システムを自社開発しています。"
+    },
+    {
+      "speaker": "akari",
+      "text": "クラフテクスはKintone向けに、帳票を自動で振り分けるAI-OCRの新機能を出しました。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "日立は放射線治療後の経過を予測するAI技術を開発。47例での探索的な検証段階です。"
+    },
+    {
+      "speaker": "akari",
+      "text": "ここからは海外です。OpenAIはCodex CLI 0.179.0を公開しました。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "サンドボックスなしの再試行には個別の承認が必要に。エージェントの安全設計が進みます。"
+    },
+    {
+      "speaker": "akari",
+      "text": "AnthropicのClaude Code v2.1.352では、MCPのパラメータ単位で許可や拒否ができます。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "奇しくも同日、両社とも「権限と確認」を強める更新でした。今日のテーマですね。"
+    },
+    {
+      "speaker": "akari",
+      "text": "Micronの決算は売上高636億ドルと記録的でした。AIメモリ需要の強さが表れています。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "Ellipsis HealthはシリーズBで7,000万ドルを調達。CVSとSalesforceが共同リードです。"
+    },
+    {
+      "speaker": "akari",
+      "text": "Morgan StanleyはClaude製エージェントを財務業務で本番運用し、初月に18,000件を処理。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "数値はいずれも発表側の公表値です。その点は記事でも注記しています。"
+    },
+    {
+      "speaker": "akari",
+      "text": "Googleは医療向けの埋め込みモデル、EmbeddingGemma for Biomedicineを公開しました。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "患者データを外に出さない環境で使える設計が、病院内での活用を広げそうです。"
+    },
+    {
+      "speaker": "akari",
+      "text": "Google.orgはAI生成仮説の実験検証を支援するファンドを設立し、9機関を選びました。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "Thinking Machines Labは、常時稼働の対話モデル「Inkling Interaction」を公開。"
+    },
+    {
+      "speaker": "akari",
+      "text": "話すべきかをモデル自ら判断する設計で、Playgroundは条件付きで無料提供されています。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "今日のまとめです。エージェントに任せる範囲が広がるほど、権限と確認の設計が要になります。"
+    },
+    {
+      "speaker": "akari",
+      "text": "日本でも国産モデルや権限・監査を備えた基盤が出そろい、実装の段階が深まっています。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "詳しくは記事本文と各社の一次情報をご確認ください。数値の出どころも注記しています。"
+    },
+    {
+      "speaker": "akari",
+      "text": "AIビジネスニュース、12月19日配信分は以上です。水野あかりでした。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "高瀬直人でした。次回もお楽しみに。"
+    }
+  ]
+}
