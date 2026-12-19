@@ -1,0 +1,76 @@
+{
+  "utterances": [
+    {
+      "speaker": "akari",
+      "text": "こんにちは、水野あかりです。AIビジネスニュース、12月20日配信分をお届けします。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "こんにちは、高瀬直人です。対象は12月19日に公開されたニュース、海外8件です。"
+    },
+    {
+      "speaker": "akari",
+      "text": "この番組の音声はAIで生成しています。発音や話し方が不自然な場合がありますが、ご了承ください。"
+    },
+    {
+      "speaker": "akari",
+      "text": "12月19日は土曜日。日本企業の新規発表は確認できなかったため、今日は海外のみです。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "まずOpenAI。音声モデルGPT-Live-1.2が、カメラ映像も見られるようになりました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "聞く、話す、見るが同時です。有料プランの標準音声になり、APIでも使えます。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "同じくOpenAIのSkydiveはWindows対応。PC操作エージェントが広がります。"
+    },
+    {
+      "speaker": "akari",
+      "text": "ホリデー期間は週1時間の無料枠も。定型操作の自動化を試す好機ですね。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "Googleは高速モデルGemini Heliumを公開。大量処理とサブエージェント向けです。"
+    },
+    {
+      "speaker": "akari",
+      "text": "Antigravityにはロボット向けプラグインも。検証から実機まで一つの環境で回せます。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "MetaのMuse 3モデルはMicrosoft Foundryでプレビュー開始です。"
+    },
+    {
+      "speaker": "akari",
+      "text": "大きいモデルと安い小型モデルを使い分ける、モデルルーティングの選択肢です。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "OpenAIはChatGPT for Marketingを開始。部門ごとの文脈を読み込む設計です。"
+    },
+    {
+      "speaker": "akari",
+      "text": "調査から計測まで工程全体を寄せる流れ。業務ソフト化が進みますね。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "AWSはBedrockでClaude Opus 5.5のソウル推論を開始しました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "データを国内に留める要件への対応です。規制産業でも使いやすくなります。"
+    },
+    {
+      "speaker": "naoto",
+      "text": "SageMaker AIは、遅延やコストの数値目標から推論構成を選べるようになりました。"
+    },
+    {
+      "speaker": "akari",
+      "text": "要件を満たす中で最安を選ぶ。コスト管理の考え方が変わります。詳しくは記事一覧へ。それでは、また明日。"
+    }
+  ]
+}
