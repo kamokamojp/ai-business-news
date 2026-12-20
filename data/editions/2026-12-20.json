@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "sourceDate": "2026-12-20",
+  "editionDate": "2026-12-21",
+  "timezone": "Asia/Tokyo",
+  "status": "partial",
+  "updatedAt": "2026-12-20T18:30:00Z",
+  "notice": "2026年12月20日（日・日本時間）に公開されたと一次情報で確認できたAIビジネス関連記事4件（日本1件・海外3件）です。12月20日は日曜日で新規発表が少なく、前日分（12月19日公開）の発表を当日分として混ぜることはしていません。日本ではシャノン合同会社の市場調査AIインタビュー「whylia」の提供開始、海外ではOpenAIの内部モデルによるBSD予想ランク部分の証明主張（Lean形式化の独立チェック通過、査読・認定は未了）、CodexとClaude Codeのバグ報告を悪用した「偽の修正」マルウェア配布への注意喚起、FT報道に基づくOpenAIへの融資条件厳格化の伝達（Reuters未検証）を取り上げました。本日の話題は「AIの主張と信用をどう検証するか」です。DラボMCPは利用でき、AIチャンネルの最新ブログは2026年12月17日付（TapNow「CreativeOS 2.0」のCanvas機能まとめ）で、対象日の新規分はなかったため本号の候補にはしませんでした。Grok無料Webは本日もアクセス制限（「Your request was blocked.」）で利用できず、候補は得られなかったため他情報源で調査しました。AnthropicのLLM研究制限やGoogle SpannerCGなどは、一次発表の日付が対象日と確認できなかったため掲載を見送りました。発表日と実際の提供・開始時期を区別し、自己申告値や推計、伝聞段階の情報は注記しています。網羅リストではありません。",
+  "articles": [
+    {
+      "id": "shannon-whylia-20261220",
+      "region": "japan",
+      "category": "product",
+      "title": "シャノン合同会社、市場調査のAIインタビューシステム「whylia」を提供開始",
+      "summary": "シャノン合同会社は2026年12月20日、市場調査のAIインタビューシステム「whylia（ワイリア）」の提供を開始した。AIアバターが回答者に1人ずつ声または文字で質問し、自由回答には内容に応じてAIが追加質問を行う。回答の分類、クロス集計・有意差検定・相関・因子分析などの統計分析、PDF／Wordレポート出力までを自動化する。アバターは49人から選択でき、質問は日本語で作成して9言語へ自動翻訳し、外国語の回答は日本語に翻訳して集計する。Claude等のAIクライアントから調査作成や集計確認を行えるMCP対応も備える。料金・プランは公式サイト掲載とされ、本発表に価格の数値は含まれていない。",
+      "whyItMatters": "市場調査の「聞き取り→分類→集計→報告書」を一気通貫で自動化する国産の業務特化AIサービス。自由回答の深掘りと統計処理を同じ基盤で回せる点と、MCP対応で既存のAIクライアントから調査を操作できる設計が実務上の論点になる。",
+      "publisher": "シャノン合同会社",
+      "eventDate": "2026年12月20日に提供開始。",
+      "eventDateNote": "提供開始済み。登録は公式サイトからメールアドレスまたはGoogle／Microsoftアカウントで行う。",
+      "metricsNote": "アバター49人、9言語対応、12種のテンプレート、回答形式5種はいずれも同社の発表値（会社発表）。価格は本発表に記載なし（公式サイト掲載）。",
+      "selfReportedMetrics": true,
+      "vendors": [
+        "シャノン合同会社",
+        "Anthropic"
+      ],
+      "originalUrl": "https://shannon.co.jp/news/whylia-launch/",
+      "publicationDate": "2026-12-20",
+      "publicationDateJst": "2026-12-20",
+      "publishedAtOriginal": "2026年12月20日（日本時間。同社公式ページ本文に「2026年12月20日より提供を開始」と明記、英語版ページにも日付表示「2026.12.20」）",
+      "publicationDateNote": "シャノン合同会社の公式ニュースページを直接確認。本文冒頭に「2026年12月20日より、市場調査のAIインタビューシステム『whylia』の提供を開始いたしました」と明記され、英語版ページの見出し直下にも「2026.12.20 Product」の日付表示があることを確認した。",
+      "publicationDateEvidenceUrl": "https://shannon.co.jp/en/news/whylia-launch/",
+      "publicationTimezoneEvidenceUrl": "https://shannon.co.jp/news/whylia-launch/",
+      "sourceType": "primary source"
+    },
+    {
+      "id": "openai-bsd-lean-20261220",
+      "region": "world",
+      "category": "research",
+      "title": "OpenAIの内部モデルがBSD予想のランク部分の証明を主張 ― Lean形式化がMIT研究者の独立チェックを通過",
+      "summary": "OpenAIは数学論文4本とLean形式化を公式GitHubリポジトリに追加し、そのPull Requestは日本時間12月20日午前10時19分にマージされた。主論文は、ミレニアム懸賞問題の一つ「バーチ・スウィンナートン＝ダイア予想」のランク部分を、無名の社内モデルが証明したと主張する。ただし形式化されているのはランクの等式までで、係数は一般には未決定だとOpenAI自身が明記し、論文群は「生の研究データ」と位置づけられている。査読は未了でクレイ数学研究所の認定もないが、MITの数学者Andrew Sutherlandが独立環境でLeanチェックを実施し、6つのチャレンジ全48件が標準公理のみで通過したと報告された。",
+      "whyItMatters": "「AIが未解決問題を解いた」という主張を、印象ではなく機械検証可能な形で評価できる大型事例。研究開発におけるAIの到達点と、その主張の検証コストがそのまま論点になる。現時点では「OpenAIの主張＋形式部分の独立チェック通過」であり、数学界の承認ではない点は区別が必要。",
+      "publisher": "OpenAI（公式GitHubリポジトリ openai/math）",
+      "eventDate": "論文とLean形式化は2026年12月19日（米国時間）に公開され、PRは12月20日（UTC）にマージ。",
+      "eventDateNote": "公開済み（GitHub上の研究データ）。査読・クレイ研究所の認定は未了。",
+      "metricsNote": "論文の主張・ページ数・ファイル数はOpenAI自身の自己申告。48件全てのチェック通過はSutherland（MIT）の独立検証に基づく報道で、OpenAIの自己申告ではない。",
+      "selfReportedMetrics": true,
+      "vendors": [
+        "OpenAI"
+      ],
+      "originalUrl": "https://github.com/openai/math/pull/10",
+      "publicationDate": "2026-12-19",
+      "publicationDateJst": "2026-12-20",
+      "publishedAtOriginal": "2026-12-20T01:19:36Z（UTC、Pull Request #10がmainへマージされた時刻。日本時間12月20日10:19）",
+      "publicationDateNote": "OpenAI公式GitHubリポジトリのPull Request #10を直接確認し、「Merged」状態とマージコミット（25d68c071b4859f800ddbe07a3d51f37830104d2）を確認した。マージ時刻2026-12-20T01:19:36Zは、コミットIDを併記した二次報道とも一致する。",
+      "publicationDateEvidenceUrl": "https://deeptechpost.com/story/openai-publishes-lean-verified-weak-bsd-rank-conjecture-proof",
+      "publicationTimezoneEvidenceUrl": "https://github.com/openai/math/pull/10",
+      "sourceType": "primary source"
+    },
+    {
+      "id": "fake-fix-malware-codex-claude-20261220",
+      "region": "world",
+      "category": "security",
+      "title": "CodexとClaude Codeのバグ報告に「偽の修正」コメント ― PowerShell実行を促すマルウェア配布が45リポジトリで確認",
+      "summary": "GitHubのバグ報告（Issue）に、その内容に合わせて書かれた「偽の修正」コメントを投稿し、PowerShellコマンドの実行を促してマルウェアを入れさせる手口が確認されたと、BleepingComputerが報じた。対象にはOpenAIのCodexやAnthropicのClaude CodeのリポジトリのIssueも含まれ、匿名の研究者が36アカウント・45リポジトリ・50件の悪性コメントを数えたという。コマンドはドメインを断片から組み立ててメモリ上で実行し、ローダーを落とす。最終ペイロードは未特定で、多くのセキュリティ判定では悪性と判定されていなかった。Claude CodeのIssueでは、報告者本人がコマンドを実行したとみられる返信も確認されている。",
+      "whyItMatters": "AIコーディングツールの利用者そのものが標的で、「Issueに書かれたコマンドをそのまま実行する」という開発者の日常習慣が攻撃面になっている。Codex／Claude Codeを業務利用するチームは、Issue・コメント由来のコマンド実行を禁止する運用ルールの点検が即効く。",
+      "publisher": "BleepingComputer",
+      "eventDate": "報道は2026年12月19日（米国東部時間）。攻撃自体の発生時期は記事中で特定されていない。",
+      "eventDateNote": "対象はGitHub上の公開Issue。Codex／Claude Code利用チームは出所不明のコマンド実行を避けることが推奨される。",
+      "metricsNote": "50件／36アカウント／45リポジトリは匿名研究者の集計をBleepingComputerが報道したもの（ベンダーの自己申告ではない）。ローダーの挙動分析はThreatFoxのエントリに基づく。最終ペイロードは未特定。",
+      "selfReportedMetrics": true,
+      "vendors": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "publicationDate": "2026-12-19",
+      "publicationDateJst": "2026-12-20",
+      "publishedAtOriginal": "Published: 2026-12-19T10:26:32-05:00（米国東部時間。日本時間12月20日00:26）",
+      "publicationDateNote": "BleepingComputerの記事ページを直接確認し、ページ末尾のAdditional Detailsに「Published: 2026-12-19T10:26:32-05:00」とタイムゾーン付きで明記されていることを確認した。日本時間では12月20日00:26に当たる。",
+      "publicationDateEvidenceUrl": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "publicationTimezoneEvidenceUrl": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "sourceType": "primary source"
+    },
+    {
+      "id": "openai-lender-terms-reuters-20261220",
+      "region": "world",
+      "category": "trend",
+      "title": "OpenAIへの融資条件が厳格化か ― FT報道をReutersが伝達、現金燃焼への懸念",
+      "summary": "Financial Timesが関係者の話として、OpenAIの信用力への懸念から貸し手が融資条件を厳しくしていると報じ、Reutersが12月20日に伝えた。条件には融資契約期間の短縮が含まれるという。Reutersは現時点でFT報道を独自に確認できておらず、OpenAIは通常営業時間外のためコメントしていない。記事は併せて、OpenAIが上場を前に回転信用枠の拡大を銀行に打診したとする先行報道や、The Informationが報じた現金燃焼の見通し（2026年に450億ドル規模）も紹介している。",
+      "whyItMatters": "フロンティアモデル開発競争のコストが、株式調達だけでなく「借入条件」という形で表面化した事例。AIインフラ投資の持続可能性を金融側の条件から読む材料になる。ただし本件はFT報道をReutersが未検証のまま伝えた段階であり、金額・条件の確定情報ではない。",
+      "publisher": "Reuters",
+      "eventDate": "FT報道・Reuters伝達はいずれも2026年12月20日。",
+      "eventDateNote": "OpenAIからの公式コメントは現時点でなし（営業時間外）。融資条件の確定情報ではない。",
+      "metricsNote": "融資条件はFTが関係者情報として報道し、Reutersは未検証と明記。現金燃焼の見通しはThe Information報道の引用。いずれもOpenAIの自己申告・公式確認ではない。",
+      "selfReportedMetrics": true,
+      "vendors": [
+        "OpenAI"
+      ],
+      "originalUrl": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/",
+      "publicationDate": "2026-12-20",
+      "publicationDateJst": "2026-12-20",
+      "publishedAtOriginal": "2026年12月20日（日曜。Reuters記事本文が「the Financial Times reported on Sunday」と明記し、URLにも2026-12-20の日付を含む）",
+      "publicationDateNote": "Reutersの記事ページを直接確認。本文冒頭が日曜（2026-12-20）のFT報道であること、URLに2026-12-20の日付を含むことを確認した。Reuters自身がFT報道を未検証と明記しているため、本記事でも伝聞段階であることを明示する。",
+      "publicationDateEvidenceUrl": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/",
+      "publicationTimezoneEvidenceUrl": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/",
+      "sourceType": "primary source"
+    }
+  ],
+  "radioAudioUrl": "https://kamokamojp.github.io/ai-business-news/editions/radio_show-2026-12-20.mp3",
+  "radioScriptPath": "scripts/radio-script-2026-12-20.json",
+  "radioBuilderPath": "scripts/build-radio-2026-12-20.mjs",
+  "radioSpeechPath": "scripts/speech-2026-12-20.js"
+}
