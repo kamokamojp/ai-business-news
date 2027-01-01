@@ -3,6 +3,14 @@
   "timezone": "Asia/Tokyo",
   "editions": [
     {
+      "editionDate": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "jsonPath": "data/editions/2027-01-01.json",
+      "markdownPath": "digests/2027-01-01.md",
+      "htmlPath": "html/ai-business-news-2027-01-01.html",
+      "status": "partial"
+    },
+    {
       "editionDate": "2027-01-01",
       "sourceDate": "2026-12-31",
       "jsonPath": "data/editions/2026-12-31.json",
